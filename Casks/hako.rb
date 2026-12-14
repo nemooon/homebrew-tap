@@ -1,6 +1,6 @@
 cask "hako" do
-  version "0.8"
-  sha256 "1f19702b24f471cb799b94533eb2d8cfe1b8d8b69c1f5bdea57055b86f8dd25b"
+  version "0.9"
+  sha256 "6adccaec63fe564252d558068c01e710de27974a095f62f7b2a3c55b57819ded"
 
   url "https://github.com/nemooon/hako/releases/download/v#{version}/Hako-#{version}.zip"
   name "Hako"

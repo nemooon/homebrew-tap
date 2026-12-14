@@ -1,6 +1,6 @@
 cask "track" do
-  version "0.8.2"
-  sha256 "cc8e36e3c5c12f4df98a9b1b82b02bbd255b8f060327fa75a5064ba60766346d"
+  version "0.9.0"
+  sha256 "886b1f4ff7db213a77964b32f72afd666d6b1ead06eb074c612fba4c1b8e4111"
 
   url "https://github.com/nemooon/track/releases/download/v#{version}/Track-#{version}.zip"
   name "Track"
